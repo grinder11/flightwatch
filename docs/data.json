@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-25T23:03:18+00:00",
+ "generated": "2026-11-27T22:40:16+00:00",
  "floor": 900,
  "ceiling": 1500,
  "routes": [
@@ -13,24 +13,24 @@
    "depart": "2027-05-14",
    "back": "2027-05-24",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 36,
-   "now": 1565.0,
+   "n": 37,
+   "now": 1606.0,
    "min": 1315.0,
    "p20": 1349.0,
    "median": 1491.0,
    "max": 1625.0,
-   "carrier": "Alaska/JAL out / JAL back",
+   "carrier": "JAL out / Alaska/JAL back",
    "stops": 1,
-   "duration_min": 2045,
+   "duration_min": 1583,
    "full_read": true,
-   "outbound_stops": 1,
-   "outbound_duration_min": 910,
-   "outbound_depart": "2027-05-14 10:15",
-   "outbound_arrive": "2027-05-15 17:25",
+   "outbound_stops": 0,
+   "outbound_duration_min": 670,
+   "outbound_depart": "2027-05-14 11:55",
+   "outbound_arrive": "2027-05-15 15:05",
    "return_stops": 1,
-   "return_duration_min": 1135,
-   "return_depart": "2027-05-24 06:45",
-   "return_arrive": "2027-05-24 09:40",
+   "return_duration_min": 913,
+   "return_depart": "2027-05-24 17:45",
+   "return_arrive": "2027-05-24 16:58",
    "verdict": "above median -- wait",
    "series": [
     {
@@ -176,6 +176,10 @@
     {
      "d": "2026-11-25",
      "p": 1565.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1606.0
     }
    ]
   },
@@ -189,8 +193,8 @@
    "depart": "2027-05-14",
    "back": "2027-05-24",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 39,
-   "now": 1881.0,
+   "n": 40,
+   "now": 1759.0,
    "min": 1530.0,
    "p20": 1631.0,
    "median": 1783.0,
@@ -207,7 +211,7 @@
    "return_duration_min": 610,
    "return_depart": "2027-05-24 16:55",
    "return_arrive": "2027-05-24 11:05",
-   "verdict": "above median -- wait",
+   "verdict": "below median -- decent",
    "series": [
     {
      "d": "2026-09-12",
@@ -364,6 +368,10 @@
     {
      "d": "2026-11-25",
      "p": 1881.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1759.0
     }
    ]
   },
@@ -377,11 +385,11 @@
    "depart": "2027-05-14",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 26,
+   "n": 27,
    "now": 1565.0,
    "min": 1322.0,
    "p20": 1323.0,
-   "median": 1607.5,
+   "median": 1606.0,
    "max": 1835.0,
    "carrier": "Alaska/JAL out / JAL back",
    "stops": 1,
@@ -500,6 +508,10 @@
     {
      "d": "2026-11-25",
      "p": 1565.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1565.0
     }
    ]
   },
@@ -513,25 +525,25 @@
    "depart": "2027-05-14",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 39,
-   "now": 1981.0,
+   "n": 40,
+   "now": 1871.0,
    "min": 1530.0,
-   "p20": 1736.6,
+   "p20": 1736.8,
    "median": 1883.0,
    "max": 2117.0,
-   "carrier": "United",
+   "carrier": "ANA out / United back",
    "stops": 0,
-   "duration_min": 1300,
+   "duration_min": 1285,
    "full_read": true,
    "outbound_stops": 0,
-   "outbound_duration_min": 690,
-   "outbound_depart": "2027-05-14 10:25",
-   "outbound_arrive": "2027-05-15 13:55",
+   "outbound_duration_min": 675,
+   "outbound_depart": "2027-05-14 01:45",
+   "outbound_arrive": "2027-05-15 05:00",
    "return_stops": 0,
    "return_duration_min": 610,
    "return_depart": "2027-05-23 16:55",
    "return_arrive": "2027-05-23 11:05",
-   "verdict": "above median -- wait",
+   "verdict": "below median -- decent",
    "series": [
     {
      "d": "2026-09-12",
@@ -688,6 +700,10 @@
     {
      "d": "2026-11-25",
      "p": 1981.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1871.0
     }
    ]
   },
@@ -701,11 +717,11 @@
    "depart": "2027-05-14",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / HND\u2192SFO",
-   "n": 38,
+   "n": 39,
    "now": 1556.0,
    "min": 1311.0,
-   "p20": 1353.6,
-   "median": 1489.0,
+   "p20": 1354.4,
+   "median": 1506.0,
    "max": 1697.0,
    "carrier": "Alaska/JAL",
    "stops": null,
@@ -872,6 +888,10 @@
     {
      "d": "2026-11-25",
      "p": 1556.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1556.0
     }
    ]
   },
@@ -885,10 +905,10 @@
    "depart": "2027-05-14",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / HND\u2192SFO",
-   "n": 39,
+   "n": 40,
    "now": 1645.0,
    "min": 1577.0,
-   "p20": 1659.4,
+   "p20": 1654.0,
    "median": 1748.0,
    "max": 1917.0,
    "carrier": "JAL",
@@ -1060,6 +1080,10 @@
     {
      "d": "2026-11-25",
      "p": 1645.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1645.0
     }
    ]
   },
@@ -1073,24 +1097,24 @@
    "depart": "2027-05-13",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 39,
-   "now": 1553.0,
+   "n": 40,
+   "now": 1564.0,
    "min": 1322.0,
    "p20": 1350.0,
    "median": 1496.0,
    "max": 1725.0,
-   "carrier": "Alaska/JAL out / JAL back",
+   "carrier": "American out / American/JAL back",
    "stops": 1,
-   "duration_min": 2045,
+   "duration_min": 1770,
    "full_read": true,
    "outbound_stops": 1,
-   "outbound_duration_min": 910,
-   "outbound_depart": "2027-05-13 10:15",
-   "outbound_arrive": "2027-05-14 17:25",
+   "outbound_duration_min": 935,
+   "outbound_depart": "2027-05-13 08:15",
+   "outbound_arrive": "2027-05-14 15:50",
    "return_stops": 1,
-   "return_duration_min": 1135,
-   "return_depart": "2027-05-23 06:45",
-   "return_arrive": "2027-05-23 09:40",
+   "return_duration_min": 835,
+   "return_depart": "2027-05-23 17:45",
+   "return_arrive": "2027-05-23 15:40",
    "verdict": "above median -- wait",
    "series": [
     {
@@ -1248,6 +1272,10 @@
     {
      "d": "2026-11-25",
      "p": 1553.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1564.0
     }
    ]
   },
@@ -1261,11 +1289,11 @@
    "depart": "2027-05-13",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 39,
-   "now": 1671.0,
+   "n": 40,
+   "now": 1628.0,
    "min": 1368.0,
-   "p20": 1536.6,
-   "median": 1671.0,
+   "p20": 1536.8,
+   "median": 1665.5,
    "max": 1966.0,
    "carrier": "United",
    "stops": 0,
@@ -1436,6 +1464,10 @@
     {
      "d": "2026-11-25",
      "p": 1671.0
+    },
+    {
+     "d": "2026-11-27",
+     "p": 1628.0
     }
    ]
   }
