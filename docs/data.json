@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T06:59:11+00:00",
+ "generated": "2026-12-17T18:59:16+00:00",
  "floor": 900,
  "ceiling": 1500,
  "routes": [
@@ -225,11 +225,11 @@
    "depart": "2027-05-14",
    "back": "2027-05-24",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 49,
-   "now": 1759.0,
+   "n": 50,
+   "now": 1757.0,
    "min": 1530.0,
-   "p20": 1633.6,
-   "median": 1782.0,
+   "p20": 1633.8,
+   "median": 1776.0,
    "max": 1961.0,
    "carrier": "United",
    "stops": 0,
@@ -440,6 +440,10 @@
     {
      "d": "2026-12-16",
      "p": 1759.0
+    },
+    {
+     "d": "2026-12-17",
+     "p": 1757.0
     }
    ]
   },
@@ -1305,20 +1309,20 @@
    "depart": "2027-05-13",
    "back": "2027-05-23",
    "path": "SFO\u2192HND / KIX\u2192SFO",
-   "n": 49,
-   "now": 1564.0,
+   "n": 50,
+   "now": 1572.0,
    "min": 1322.0,
    "p20": 1491.0,
-   "median": 1553.0,
+   "median": 1558.5,
    "max": 1725.0,
-   "carrier": "American out / American/JAL back",
+   "carrier": "Alaska/JAL out / American/JAL back",
    "stops": 1,
-   "duration_min": 1770,
+   "duration_min": 1745,
    "full_read": true,
    "outbound_stops": 1,
-   "outbound_duration_min": 935,
-   "outbound_depart": "2027-05-13 08:15",
-   "outbound_arrive": "2027-05-14 15:50",
+   "outbound_duration_min": 910,
+   "outbound_depart": "2027-05-13 10:15",
+   "outbound_arrive": "2027-05-14 17:25",
    "return_stops": 1,
    "return_duration_min": 835,
    "return_depart": "2027-05-23 17:45",
@@ -1520,6 +1524,10 @@
     {
      "d": "2026-12-16",
      "p": 1564.0
+    },
+    {
+     "d": "2026-12-17",
+     "p": 1572.0
     }
    ]
   },
